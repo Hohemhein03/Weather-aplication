@@ -1,0 +1,68 @@
+/* Importar la fuente Geist desde la ruta correcta */
+@font-face {
+  font-family: 'Geist';
+  src: url('/fonts/geist-font-1.5.1/geist-font-1.5.1/fonts/Geist/webfonts/Geist-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+
+body {
+  font-family:  system-ui, -apple-system, sans-serif;
+}
+
+@keyframes pulse-glow {
+  0%,
+  100% {
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.6);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes bounce-soft {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-18px); }
+}
+
+.animate-bounce-soft {
+  animation: bounce-soft 1.2s cubic-bezier(0.6, 0.05, 0.2, 0.95) infinite;
+}
+
+
+
+
+@keyframes spin-sun-infinite {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-sun-infinite {
+  animation: spin-sun-infinite 3.5s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}

@@ -1,0 +1,51 @@
+.cloudy-animation-container {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@media (max-width: 600px) {
+  .cloudy-cloud {
+    left: unset !important;
+    /* Reubica las nubes más cerca de los bordes en móviles */
+  }
+  /* Nubes superiores */
+  .cloudy-cloud:nth-child(1) { left: 2vw !important; top: 6vh !important; }
+  .cloudy-cloud:nth-child(2) { left: 88vw !important; top: 6vh !important; }
+  /* Nubes laterales */
+  .cloudy-cloud:nth-child(3) { left: 2vw !important; top: 28vh !important; }
+  .cloudy-cloud:nth-child(4) { left: 88vw !important; top: 28vh !important; }
+  /* Nubes inferiores */
+  .cloudy-cloud:nth-child(5) { left: 8vw !important; top: 82vh !important; }
+  .cloudy-cloud:nth-child(6) { left: 84vw !important; top: 82vh !important; }
+}
+/* Contenedor de nubes siempre detrás */
+.cloudy-animation-container {
+  position: absolute;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+  z-index: 0;
+}
+
+@keyframes cloudy-float-0 {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-18px) scale(1.07); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes cloudy-float-1 {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(14px) scale(1.04); }
+  100% { transform: translateY(0) scale(1); }
+}
+
+@keyframes cloudy-float-2 {
+  0% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-10px) scale(1.09); }
+  100% { transform: translateY(0) scale(1); }
+}

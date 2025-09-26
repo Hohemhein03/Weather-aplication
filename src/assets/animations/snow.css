@@ -1,0 +1,33 @@
+.snow-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 99;
+  overflow: hidden;
+}
+
+.snow-flake {
+  position: absolute;
+  top: 0;
+  background: radial-gradient(circle, #fff 70%, #e3eaf2 100%);
+  border-radius: 50%;
+  will-change: transform, opacity;
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0.8;
+  }
+  70% {
+    opacity: 0.8;
+    transform: translateY(70vh);
+  }
+  100% {
+    transform: translateY(100vh);
+    opacity: 0;
+  }
+}
